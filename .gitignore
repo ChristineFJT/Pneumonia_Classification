@@ -1,0 +1,6 @@
+data.zip
+vgg.h5
+*.joblib
+__pycache__/
+.ipynb_checkpoints/
+.venv/
